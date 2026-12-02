@@ -8,8 +8,6 @@
 		<sourceDirectory>src</sourceDirectory>
 		<resources>
 			<resource>
-				ehfhe8hfre
-				g7h7h78yh
 				<directory>src</directory>
 				<excludes>
 					<exclude>**/*.java</exclude>
